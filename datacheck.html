@@ -15,10 +15,10 @@ layout: none
 		
 		table{border-collapse:collapse;}
 		th{text-align:left;}
-		th,td{padding:.5em; border:1px solid #efefef; vertical-align:top; max-width:200px;}
+		th,td{padding:.5em; border:1px solid #efefef; vertical-align:top;}
 		.odd{background:#f7f7f7;}
 		.empty{background:rgba(0,0,0,.15);}
-		.txt{font-family:sans-serif; font-size:.85em;}
+		.txt{font-family:sans-serif; font-size:.85em; max-width:200px;}
 		.txt p{margin:0;}
 		
 		@media (prefers-color-scheme:dark){
@@ -50,9 +50,26 @@ layout: none
 			<td>{{c.group}}</td>
 			<td>{{c.year}}</td>
 			<td class="{%if c.yr-note%}txt{%else%}empty{%endif%}">{{c.yr-note|markdownify}}</td>
-			<td{%if c.page==0%} class="empty"{%endif%}>{%if c.page==1%}yes{%else%}no{%endif%}</td>
+			<td{%if c.page==0%} class="empty"{%endif%}>{%if c.page==1%}1{%else%}0{%endif%}</td>
 		</tr>{%endfor%}</tbody>
 	</table>
 	<p>*to be linked when I figure out how I actually want to handle these</p>
+	
+	<h2>art2026.yml</h2>
+	<p>for 2026<b><u>+</u></b>, technically. (also thinking a general links data thign wouldn’t hurt, for like shriblets or dA/tumblr tags or smg. Later Tho)</p>
+	<table>
+		<thead><tr>
+			<th>date</th>
+			<th>title</th>
+			<th>slug</th>
+			<th>tags</th>
+		</tr></thead><tbody>{%for a in site.data.art2026%}<tr class="{%cycle 'odd','even'%}"><!--hmm why is this starting with an `.even`...-->
+			<td>{{a.date}}</td>
+			<td class="txt">{{a.title}}</td>
+			<td><a href="https://a-flyleaf.github.io/art-2026/{{a.slug}}">{{a.slug}}</a></td>
+			<td>[{%for t in a.tags%}{{t}}{%unless forloop.last%},{%endunless%}{%endfor%}]</td>
+		</tr>{%endfor%}</tbody>
+	</table>
+	<p>thumbnails should be imported from the art-2026 (or whichever year) site, <em style="font-style:normal;text-transform:uppercase;">not</em> copied on toyshelf</p>
 	
 </body></html>
