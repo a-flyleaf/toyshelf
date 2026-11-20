@@ -1,0 +1,40 @@
+# filename is "2026" but I'll use this for subsequent years too probably
+# follows similar YAML as the full _art files but no categories*. defer to _data/characters (see datacheck!) for the name
+# *in place of cateogries I'm just sticking `cmyk`&`hl` in the tag section when relevant
+#
+#- date: 
+#  title: ""
+#  slug: 
+#  tags: []
+
+- date: 2026-06-25
+#       date I made the /art-2026 page; model took multiple days
+  title: "brame animal."
+  slug: brame
+  tags: [brame]
+
+- date: 2026-06-21
+#       this is the art date yes! it precedes the page date which is 6/30 #hashtagNotConfusing
+  title: "hipster ’yote"
+  slug: hipster-yote
+  tags: [slade]
+
+- date: 2026-08-04
+  title: "danger: strangers"
+  slug: danger-strangers
+  tags: [cmyk,nico,ivy]
+
+- date: 2026-08-20
+  title: "people who don’t smile and people who smile maybe too much"
+  slug: cmyk
+  tags: [cmyk,nico,ivy,ava,tara,vexus,levi,dodder]
+
+- date: 2026-10-08
+  title: "the a-feuc* bus stop"
+  slug: busstop
+  tags: [cmyk,nico,ivy,hl]
+
+- date: 2026-11-18
+  title: "how it feels."
+  slug: bramebus
+  tags: [brame]
