@@ -11,7 +11,10 @@ layout: none
 		code{font-weight:bold;}
 		a:hover,a:active,a:focus{opacity:.5;}
 		
-		h2{margin:0;}
+		details{border:1px solid #808080; margin:.5em 0;}
+		summary{cursor:pointer; padding:0 .5em;} summary:hover,summary:active{background:rgba(128,128,128,.25);}
+		h2{margin:0; display:inline-block; padding:.25em 0;}
+		.dt{border-top:1px solid #afafaf; padding:0 1em;}
 		
 		table{border-collapse:collapse;}
 		th{text-align:left;}
@@ -36,40 +39,48 @@ layout: none
 	
 	<p><a href="{%include url.html%}/art/datacheck">art has its own page</a>, and will Stay there bc it is A Lot</p>
 	
-	<h2>characters.yml</h2>
-	<p><a href="{%include url.html%}/timeline">the timeline</a> has more details on these</p>
-	<table>
-		<thead><tr>
-			<th>name</th>
-			<th>group</th>
-			<th>year</th>
-			<th>yr-note</th>
-			<th>page*</th>
-		</tr></thead><tbody>{%for c in site.data.characters%}<tr class="{%cycle 'odd','even'%}">
-			<td>{{c.name}}</td>
-			<td>{{c.group}}</td>
-			<td>{{c.year}}</td>
-			<td class="{%if c.yr-note%}txt{%else%}empty{%endif%}">{{c.yr-note|markdownify}}</td>
-			<td{%if c.page==0%} class="empty"{%endif%}>{%if c.page==1%}1{%else%}0{%endif%}</td>
-		</tr>{%endfor%}</tbody>
-	</table>
-	<p>*to be linked when I figure out how I actually want to handle these</p>
+	<details>
+		<summary><h2>art-newer.yml</h2></summary>
+		<div class="dt">
+			<p>2026 onwards!</p>
+			<table>
+				<thead><tr>
+					<th>date</th>
+					<th>title</th>
+					<th>slug</th>
+					<th>tags</th>
+				</tr></thead><tbody>{%for a in site.data.art-newer%}<tr class="{%cycle 'odd','even'%}"><!--hmm why is this starting with an `.even`...-->
+					<td>{{a.date}}</td>
+					<td class="txt">{{a.title}}</td>
+					<td><a href="https://a-flyleaf.github.io/art-2026/{{a.slug}}">{{a.slug}}</a></td>
+					<td>[{%for t in a.tags%}{{t}}{%unless forloop.last%},{%endunless%}{%endfor%}]</td>
+				</tr>{%endfor%}</tbody>
+			</table>
+			<p>thumbnails should be imported from the art-2026 (or whichever year) site, <em style="font-style:normal;text-transform:uppercase;">not</em> copied on toyshelf</p>
+		</div><!--/.dt-->
+	</details>
 	
-	<h2>art2026.yml</h2>
-	<p>for 2026<b><u>+</u></b>, technically. (also thinking a general links data thign wouldn’t hurt, for like shriblets or dA/tumblr tags or smg. Later Tho)</p>
-	<table>
-		<thead><tr>
-			<th>date</th>
-			<th>title</th>
-			<th>slug</th>
-			<th>tags</th>
-		</tr></thead><tbody>{%for a in site.data.art2026%}<tr class="{%cycle 'odd','even'%}"><!--hmm why is this starting with an `.even`...-->
-			<td>{{a.date}}</td>
-			<td class="txt">{{a.title}}</td>
-			<td><a href="https://a-flyleaf.github.io/art-2026/{{a.slug}}">{{a.slug}}</a></td>
-			<td>[{%for t in a.tags%}{{t}}{%unless forloop.last%},{%endunless%}{%endfor%}]</td>
-		</tr>{%endfor%}</tbody>
-	</table>
-	<p>thumbnails should be imported from the art-2026 (or whichever year) site, <em style="font-style:normal;text-transform:uppercase;">not</em> copied on toyshelf</p>
+	<details>
+		<summary><h2>characters.yml</h2></summary>
+		<div class="dt">
+			<p><a href="{%include url.html%}/timeline">the timeline</a> has more details on these</p>
+			<table>
+				<thead><tr>
+					<th>name</th>
+					<th>group</th>
+					<th>year</th>
+					<th>yr-note</th>
+					<th>page*</th>
+				</tr></thead><tbody>{%for c in site.data.characters%}<tr class="{%cycle 'odd','even'%}">
+					<td>{{c.name}}</td>
+					<td>{{c.group}}</td>
+					<td>{{c.year}}</td>
+					<td class="{%if c.yr-note%}txt{%else%}empty{%endif%}">{{c.yr-note|markdownify}}</td>
+					<td{%if c.page==0%} class="empty"{%endif%}>{%if c.page==1%}1{%else%}0{%endif%}</td>
+				</tr>{%endfor%}</tbody>
+			</table>
+			<p>*to be linked when I figure out how I actually want to handle these</p>
+		</div><!--/.dt-->
+	</details>
 	
 </body></html>
