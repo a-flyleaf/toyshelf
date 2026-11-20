@@ -65,3 +65,4 @@ henceforth not noting copyedits & fixes unless substantial
 - November 20:
 	- added "2026 note" to about page
 	- backend data for art from 2026+
+	- added 2026+ art to art index
