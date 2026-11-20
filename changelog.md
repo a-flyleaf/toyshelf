@@ -62,3 +62,4 @@ henceforth not noting copyedits & fixes unless substantial
 - October 18:
 	- made the index title less redundant
 	- cleaned up the cmyk page (by sawing off the placeholder bits); still not linked anywhere
+- November 20: added "2026 note" to about page

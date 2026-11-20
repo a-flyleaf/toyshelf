@@ -50,11 +50,17 @@ Thanks for stopping by <span style="display:inline-block;">\o/</span>
 
 
 ## about site
-Made over the course of a month, [on and off]({%include url.html%}/changelog), with the same tools as everything else in the a-flyleaf.github ecosystem: [Jekyll](https://jekyllrb.com/) + good ol' HTML + CSS.
+Made over the course of a month in 2022, [on and off]({%include url.html%}/changelog), with the same tools as everything else in the a-flyleaf.github ecosystem: [Jekyll](https://jekyllrb.com/) + good ol' HTML + CSS. Updates sporadically.
 
+### backend footnote
 Techy explanation for the "backend site generation" date-fudging that comes up with certain art:
 - Art pages and  their thumbnails are generated automatically.
 - To grab the image URL, the layout pulls from the page date in <abbr title="year-month-day">YYYY-MM-DD</abbr> format.
 - Because it *only* looks for date information, different art posts can't share a date.
 
-Are there better ways to do this? Yes! Did I think of them at the time of making the site? No! It doesn't come up often enough for me to implement major changes retroactively, though. For now.
+Are there better ways to do this? Yes! Did I think of them at the time of making the site? No! It doesn't come up often enough for me to implement major changes retroactively, though.
+<!--2026-11-20 note: ok easiest way to do this is like. y'know how dragonotes handles multiple versions of an art post. that's fine. optional qualifier slug then an if statement in every loop
+	if I ever make a new layout for this Entire Site then I'll go apply it manually & fix URLs while I'm at it. not rn tho!-->
+
+### 2026 note
+Before 2026 my art postings were scattered around the internet. *In*&nbsp;2026 I made [a devoted art site](https://a-flyleaf.github.io/art-2026/); art from this year onward would be entirely redundant to copy here. So I don't! I am not entirely sure how to handle that, in character-specific galleries and such. We'll see.
