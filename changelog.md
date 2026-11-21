@@ -71,3 +71,4 @@ henceforth not noting copyedits & fixes unless substantial
 		- art/disaster-crew → disaster-crew/art
 		- art/newhell nuked entirely, redirects to index gallery subheading
 		- art/misc deliberately not touched for now
+	- combined Slade's pages into one decorative-layout page (still working on it)
