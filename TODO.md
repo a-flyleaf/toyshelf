@@ -14,4 +14,7 @@
 +/cmyk was originally meant to have images (WHO > character thumbnails under the sentence; DOSSIER > left-floating images near the stats) but NGL I kinda like it without. pictures can stay on the more OC-esque pages.
 
 
-[11/20] inconsistent alt text use throughout the site... *eh* smg to save for a layout overhaul
+[11/20]
+- inconsistent alt text use throughout the site... *eh* smg to save for a layout overhaul
+- update 404.html/sitemap, also after The Great Reorganizing
+- finally, delete the redirects? don't thiiink I link to the art-category indexes on other sites
