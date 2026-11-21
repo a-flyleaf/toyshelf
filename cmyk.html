@@ -193,8 +193,8 @@ elsewhere:
       Other pages relevant to these characters.
   - h3: on toyshelf
     txt: |-
-      - [<b>/disaster-crew</b>](INC_URL/disaster-crew): The previous version of this story's writeup, more in the style of an OC infodump than a moody teaser. Individual character galleries & factoid-pages can be found from here.
-      - [<b>/art index</b>](INC_URL/art/disaster-crew): A gallery of everything (pre-2026*) relevant to these characters, including the stray picture that doesn't include any of them.
+      - [<b>/disaster-crew</b>](INC_URL/disaster-crew): The previous version of this canon's writeup, more in the style of an OC infodump than a moody teaser. Individual character galleries & factoid-pages can be found from here.
+      - [/disaster-crew<b>/art</b>](INC_URL/art/disaster-crew): A gallery of everything (pre-2026*) relevant to these characters, including the stray picture that doesn't include any of them.
       - [/2026-06-15](INC_URL/disaster-crew/2018-06-15/): An extremely scrawled doodle series that just. gives away the entire (defined, more or less settled) sequence of everything. #humor
       <!--not shown: origins, links-draft-->
   - h3: on other sub-sites
@@ -335,7 +335,6 @@ elsewhere:
 					--><li><b class="up nob">Weight</b>: {{c.wgt}}</li>
 				</ul>
 				
-				<!--this is repetitive but w/e, cba to fuss with the array-in-array thing rn-->
 				<div class="floatbox"{%if c.h3=='tara'%} id="rip"{%endif%}>
 					<h4 class="up nob"><div class="wrap">{%if c.br-h4%}{{c.br-h4}}{%else%}Brief{%endif%}</div></h4>
 					<div class="wrap"><div class="desc">{{c.brief|markdownify|replace:"…","..."|replace:"—","<span class='em'>—</span>"}}</div></div>
@@ -353,7 +352,7 @@ elsewhere:
 			<summary><h2><i>[elsewhere]</i></h2></summary>{%capture incurl%}{%include url.html%}{%endcapture%}
 			<section><!--#art2-->{%capture art2%}<div id="art2">{%-for a in site.data.art-newer-%}
 				{%capture year%}{{a.date|date:"%Y"}}{%endcapture%}{%-if a.tags contains "cmyk"-%}<!--`capture` has to be on the same line or whitespace gets messed up--><a href="https://a-flyleaf.github.io/art-{{year}}/{{a.slug}}" target="_blank"><img src="https://a-flyleaf.github.io/art-{{year}}/assets/art/{{a.slug}}_100.png" alt="{{a.title}}"></a>
-			{%-endif-%}{%-endfor-%}</div>{%endcapture%}<!--/art2-->{%for e in page.elsewhere%}{%if e.h3%}<h3>{{e.h3}}</h3>{%endif%}{{e.txt|markdownify|replace:"INC_URL",incurl|replace:"—","<span class='em'>—</span>"|replace:"[ART2]",art2}}{%endfor%}</section>
+			{%-endif-%}{%-endfor-%}</div>{%endcapture%}<!--/#art2-->{%for e in page.elsewhere%}{%if e.h3%}<h3>{{e.h3}}</h3>{%endif%}{{e.txt|markdownify|replace:"INC_URL",incurl|replace:"—","<span class='em'>—</span>"|replace:"[ART2]",art2}}{%endfor%}</section>
 		</details>
 	</main>
   

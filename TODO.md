@@ -11,11 +11,7 @@
 [8/24] hey didn't I want to put the sika concept doc here... also put a full image on the misc page instead of that one lonely thumbnail, like the cringetober duo
 
 [10/18] ok so we now have like. dated base-layout pages & fancily-formatted pages for Multiple characters now; Zero, Slade, sawface with the commission someday maybe, The Entire Disaster Crew. can we like. merge these, or more clearly deprecate the base layout ones
-## /cmyk
-(these notes are still on the page, but I made them not-visible for nicer public presentation)
-- WHO: character thumbnails under the sentence
-- DOSSIER: I wanted left-floating Images of the characters also iirc. it's Literally Fine without but like for the record. mugshot-style?
++/cmyk was originally meant to have images (WHO > character thumbnails under the sentence; DOSSIER > left-floating images near the stats) but NGL I kinda like it without. pictures can stay on the more OC-esque pages.
 
 
-[11/20] alt? text???? hello??????
-^to clarify. it's used very inconsistently :I but uhhhh I'll save that for like. a brand new layout overhaul....
+[11/20] inconsistent alt text use throughout the site... *eh* smg to save for a layout overhaul
