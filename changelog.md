@@ -67,5 +67,6 @@ henceforth not noting copyedits & fixes unless substantial
 	- backend data for art from 2026+
 	- added 2026+ art to art index
 	- revamped cmyk page's last section to a linkhub
-	- moved the art indexes for disaster-crew & newhell to the relevant directories
-		- redirects on the previous URLs for now, may deprecate entirely later
+	- directory shuffling:
+		- art/disaster-crew → disaster-crew/art
+		- art/newhell nuked entirely, redirects to index gallery subheading
