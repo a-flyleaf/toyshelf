@@ -70,3 +70,4 @@ henceforth not noting copyedits & fixes unless substantial
 	- directory shuffling:
 		- art/disaster-crew → disaster-crew/art
 		- art/newhell nuked entirely, redirects to index gallery subheading
+		- art/misc deliberately not touched for now
