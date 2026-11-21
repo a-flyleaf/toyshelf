@@ -193,13 +193,14 @@ elsewhere:
       Other pages relevant to these characters.
   - h3: on toyshelf
     txt: |-
-      - [<b>/disaster-crew</b>](INC_URL/disaster-crew): The previous version of this story's writeup, more in the style of an OC infodump than a moody teaser.
-      - [<b>/art index</b>](INC_URL/art/disaster-crew): A gallery of everything relevant to these characters, including the stray picture that doesn't include any of them.
+      - [<b>/disaster-crew</b>](INC_URL/disaster-crew): The previous version of this story's writeup, more in the style of an OC infodump than a moody teaser. Individual character galleries & factoid-pages can be found from here.
+      - [<b>/art index</b>](INC_URL/art/disaster-crew): A gallery of everything (pre-2026*) relevant to these characters, including the stray picture that doesn't include any of them.
       - [/2026-06-15](INC_URL/disaster-crew/2018-06-15/): An extremely scrawled doodle series that just. gives away the entire (defined, more or less settled) sequence of everything. #humor
       <!--not shown: origins, links-draft-->
-  - h3: <i>[now leaving <span><span>a-flyleaf.</span>github.io</span>]</i>
+  - h3: on other sub-sites
     txt: |-
-      - [deviantArt tag](https://www.deviantart.com/a-flyleaf/gallery?q=%23disastercrew) ---actually do i Need to do this again. it's already on the old index....
+      - [/shriblets](https://a-flyleaf.github.io/shriblets): Various standalone pages, not all character-related.
+      - *newer art: In 2026 I stopped posting art to external sites. You can see even more of this crew in these pieces (links open in new tabs):[ART2]
 ---
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -282,6 +283,11 @@ elsewhere:
 		#elsewhere ul{margin-left:1.25em; line-height:1.5; padding-right:2em;}
 		#elsewhere a{color:inherit;} #elsewhere a:hover,#elsewhere a:active,#elsewhere a:focus{color:#808080; text-decoration:none;}
 		#elsewhere li+li{margin-top:.5em;}
+		#art2{padding-top:.25em; margin:0 -2.5px;}
+		#art2 a{display:inline-block; filter:grayscale(87.5%); margin:1.25px 2.5px;}
+			#art2 a:hover{filter:grayscale(75%);}
+			#art2 a:focus,#art2 a:active{filter:grayscale(50%);}
+		#art2 img{display:block;}
 		
 		footer a{color:inherit; text-decoration:2px dotted #808080 underline;}
 		footer a:hover,footer a:active,footer a:focus{color:#fff; text-decoration:none;}
@@ -343,9 +349,11 @@ elsewhere:
 			</section>{%endfor%}
 		</details>
 		<hr><hr>
-		<details id="elsewhere" class="meta" OPEN>
+		<details id="elsewhere" class="meta">
 			<summary><h2><i>[elsewhere]</i></h2></summary>{%capture incurl%}{%include url.html%}{%endcapture%}
-			<section>{%for e in page.elsewhere%}{%if e.h3%}<h3>{{e.h3}}</h3>{%endif%}{{e.txt|markdownify|replace:"INC_URL",incurl}}{%endfor%}</section>
+			<section><!--#art2-->{%capture art2%}<div id="art2">{%-for a in site.data.art-newer-%}
+				{%capture year%}{{a.date|date:"%Y"}}{%endcapture%}{%-if a.tags contains "cmyk"-%}<!--`capture` has to be on the same line or whitespace gets messed up--><a href="https://a-flyleaf.github.io/art-{{year}}/{{a.slug}}" target="_blank"><img src="https://a-flyleaf.github.io/art-{{year}}/assets/art/{{a.slug}}_100.png" alt="{{a.title}}"></a>
+			{%-endif-%}{%-endfor-%}</div>{%endcapture%}<!--/art2-->{%for e in page.elsewhere%}{%if e.h3%}<h3>{{e.h3}}</h3>{%endif%}{{e.txt|markdownify|replace:"INC_URL",incurl|replace:"—","<span class='em'>—</span>"|replace:"[ART2]",art2}}{%endfor%}</section>
 		</details>
 	</main>
   
