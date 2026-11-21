@@ -187,6 +187,19 @@ characters:
       Key investigator in the disappearance of a young woman, in an area adjacent to the supposed cult. Spoke personably with her friends, earning some trust and inadvertently becoming a major figure in one of their lives. He attributes this to both his downfall, when he recognized the boundaries had bled over and withdrew for his own safety, and his "revival," as the only (known) person to whom the departed's spirit has communicated. (For years between these events, he laid comatose.)
       
       He enjoys listening to that which can't always be heard, sharing word of his revelation with all who will listen, and taking long walks on the shoreline with the sand in his feet and the wind in his hair. Dodder lives in XXXXX.
+
+elsewhere:
+  - txt: |-
+      Other pages relevant to these characters.
+  - h3: on toyshelf
+    txt: |-
+      - [<b>/disaster-crew</b>](INC_URL/disaster-crew): The previous version of this story's writeup, more in the style of an OC infodump than a moody teaser.
+      - [<b>/art index</b>](INC_URL/art/disaster-crew): A gallery of everything relevant to these characters, including the stray picture that doesn't include any of them.
+      - [/2026-06-15](INC_URL/disaster-crew/2018-06-15/): An extremely scrawled doodle series that just. gives away the entire (defined, more or less settled) sequence of everything. #humor
+      <!--not shown: origins, links-draft-->
+  - h3: <i>[now leaving <span><span>a-flyleaf.</span>github.io</span>]</i>
+    txt: |-
+      - [deviantArt tag](https://www.deviantart.com/a-flyleaf/gallery?q=%23disastercrew) ---actually do i Need to do this again. it's already on the old index....
 ---
 <!DOCTYPE html>
 <html><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -206,7 +219,7 @@ characters:
 		a:focus,summary:focus{outline:.125rem dashed #bfbfbf;}
 		
 		header,footer{text-align:center; padding:1em 0;}
-		h1{font-size:1.5em; font-style:italic; color:#9f9f9f;}
+		h1{font-size:1.5em; color:#9f9f9f;}
 		header span{display:block; padding-top:.5em;}
 		hr{max-width:60em; margin:1em auto;}
 		
@@ -214,12 +227,13 @@ characters:
     summary{cursor:pointer; text-align:center; color:#808080; font-size:2em; padding:1em 0;}
 		summary h2{display:inline; color:#efefef;}
 		details[open] summary{color:#404040;} details[open] summary h2{color:#808080;}
-		h2 i{font-style:normal;}
     section{background:#efefef; color:#000; margin:1em auto; padding:1em; max-width:50em;}
     h3{font-size:1.25em; color:#404040;}
     p{line-height:1.5;} p+p{margin-top:1em;}
 		
-		#fivew h3{font-weight:bold; border-bottom:2px #808080 dashed; padding:0 0 .75em 0; margin-bottom:1em; text-align:center;}
+		.meta h3{font-weight:bold; border-bottom:2px #808080 dashed; padding:0 0 .75em 0; margin-bottom:1em; text-align:center;}
+		
+		#fivew i{font-style:normal;}
 		#fivew section{margin-bottom:2em;}
 		
 		.floatbox{overflow:auto;}
@@ -259,8 +273,18 @@ characters:
 			#levi p{font-size:.925em; line-height:1.625;}
 		#dodder .desc p{font-family:arial,sans-serif; font-size:.85em; line-height:1.65; color:#404040;}
 		
+		#elsewhere summary{font-size:1.5em;}
+		#elsewhere h2{color:#9f9f9f; font-weight:normal;}
+		#elsewhere[open] h2{color:#606060;}
+		#elsewhere h3{text-align:left; margin:.75em 0 .625em; padding:.5em 1em; border-top:2px #808080 dashed;}
+			#elsewhere ul+h3{margin-top:2em;}
+			#elsewhere h3 span{display:inline-block;}
+		#elsewhere ul{margin-left:1.25em; line-height:1.5; padding-right:2em;}
+		#elsewhere a{color:inherit;} #elsewhere a:hover,#elsewhere a:active,#elsewhere a:focus{color:#808080; text-decoration:none;}
+		#elsewhere li+li{margin-top:.5em;}
+		
 		footer a{color:inherit; text-decoration:2px dotted #808080 underline;}
-		footer a:hover,footer a:active,footer a:focus{color:#fff;}
+		footer a:hover,footer a:active,footer a:focus{color:#fff; text-decoration:none;}
     
     @media (prefers-color-scheme:dark){
       body{background:#000;}
@@ -277,14 +301,15 @@ characters:
 </head><body>
   
   <header>
-    <h1>{{page.title}}</h1>
+    <h1><i>{{page.title}}</i></h1>
     {{page.hspan|markdownify|replace:"<p>","<span>"|replace:"</p>","</span>"}}
   </header>
   
   <hr>
 	
 	<main>
-		<details id="fivew">
+		<hr>
+		<details id="fivew" class="meta">
 			<summary><h2 class="up">{{page.ws-h2}}</h2></summary>
 			{%for s in page.ws%}{%if s.h2 contains "additional"%}<hr>{%endif%}<section>
 				<h3 class="up nob">{{s.h3}}</h3>
@@ -295,7 +320,7 @@ characters:
 		<details id="dossier">
 			<summary><h2 class="up">Dossier</h2></summary>
 			{%for c in page.characters%}<section id="{{c.h3}}"{%if c.h3=='ava' or c.h3=='tara'%} class="serif"{%endif%}>
-				<h3 class="up nob">{%if c.h3=="ivy" or c.h3=="dodder"%}“{{c.h3}}”{%else%}{{c.h3}}{%endif%}</h3>
+				<h3 class="up nob">{%if c.h3=="ivy" or c.h3=="dodder"%}“{{c.h3|capitalize}}”{%else%}{{c.h3|capitalize}}{%endif%}</h3>
 				<ul class="stats"><!-- <https://stackoverflow.com/questions/2628050/ignore-whitespace-in-html> >:( -->
 					<li><b class="up nob">Full Name</b>: {{c.fullnm}}</li><!--
 					--><li><b class="up nob">Sex</b>: {{c.sex}}</li><!--
@@ -315,19 +340,16 @@ characters:
 					<h4 class="up nob"><div class="wrap">{%if c.hst-h4%}{{c.hst-h4}}{%else%}History{%endif%}</div></h4>
 					<div class="wrap"><div class="desc">{{c.history|markdownify|replace:"…","..."|replace:"—","<span class='em'>—</span>"}}</div></div>
 				</div>
-					
-				<!--[selected gallery? trivia?? idk the random OC factoids don't really fit the Mood of this page]-->
-			</section>{%endfor%}<!--
-			<hr>
-			<section>
-				## ADDITIONAL
-				Art related to this setting, but not featuring any of the main characters.
-				[the pets!! also parents (nico/ivy/ava/caines), if I still like the art enough]
-			</section>-->
+			</section>{%endfor%}
+		</details>
+		<hr><hr>
+		<details id="elsewhere" class="meta" OPEN>
+			<summary><h2><i>[elsewhere]</i></h2></summary>{%capture incurl%}{%include url.html%}{%endcapture%}
+			<section>{%for e in page.elsewhere%}{%if e.h3%}<h3>{{e.h3}}</h3>{%endif%}{{e.txt|markdownify|replace:"INC_URL",incurl}}{%endfor%}</section>
 		</details>
 	</main>
   
   <hr>
   
-  <footer><small>a page from <a href="{%include url.html%}">a-flyleaf’s toyshelf</a></small></footer>
+  <footer><small>a page from <a href="{%include url.html%}">a-flyleaf’s toyshelf</a></small></p></footer>
 </body></html>
