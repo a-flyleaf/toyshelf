@@ -18,3 +18,4 @@
 - inconsistent alt text use throughout the site... *eh* smg to save for a layout overhaul
 - update 404.html/sitemap, also after The Great Reorganizing
 - finally, delete the redirects? don't thiiink I link to the art-category indexes on other sites
+	- newhell/art can definitely get nuked, since the newhell index has the gallery Right There

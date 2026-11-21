@@ -29,22 +29,22 @@ Updates noted on [the changelog](changelog).
 
 <!--convoluted nightmare scraps
 
-{%for c in site.data.characters%}
-{{c.name}} {%assign date2=page.img|where:"nm",c.name%} ( {%for d in date2%}{{d.dt}}{%endfor%} )
-{%endfor%}
+[%for c in site.data.characters%]
+[[c.name]] [%assign date2=page.img|where:"nm",c.name%] ( [%for d in date2%][[d.dt]][%endfor%] )
+[%endfor%]
 
 
 
 
-<div id="gallery">{%for c in site.data.characters%}{%unless page.skip contains c.name%}<a href="{%include url.html%}/{%if c.group=='cmyk'%}disaster-crew/{{c.name}}{%elsif c.group=='hl'%}newhell{%else%}misc#{{c.name}}{%endif%}"><img src="{%include url.html%}/assets/img/art/{%assign c-first=site.art|where:"tags",c.name|first%}{%assign c-img=page.img|where:"nm",c.name%}{%capture c-date%}{%for i in c-img%}{{i.dt}}{%endfor%}{{c-first.date|date:"%F"}}{%endcapture%}{%capture c-datestrip%}{%if c-date.size>10%}{{c-date|truncate:10,""}}{%else%}{{c-date}}{%endif%}{%endcapture%}{{c-datestrip}}-tn{%if c-first.tags.size>1%}-{{c.name}}{%endif%}.jpg" alt=""></a>{%endunless%}
+<div id="gallery">[%for c in site.data.characters%][%unless page.skip contains c.name%]<a href="[%include url.html%]/[%if c.group=='cmyk'%]disaster-crew/[[c.name]][%elsif c.group=='hl'%]newhell[%else%]misc#[[c.name]][%endif%]"><img src="[%include url.html%]/assets/img/art/[%assign c-first=site.art|where:"tags",c.name|first%][%assign c-img=page.img|where:"nm",c.name%][%capture c-date%][%for i in c-img%][[i.dt]][%endfor%][[c-first.date|date:"%F"]][%endcapture%][%capture c-datestrip%][%if c-date.size>10%][[c-date|truncate:10,""]][%else%][[c-date]][%endif%][%endcapture%][[c-datestrip]]-tn[%if c-first.tags.size>1%]-[[c.name]][%endif%].jpg" alt=""></a>[%endunless%]
 
-{{c-datestrip}}
-{{c-datestrip.date|date:"%a"}}
-{%assign c-art=site.art|where:"date",c-datestrip%}
-{{c-art}}
+[[c-datestrip]]
+[[c-datestrip.date|date:"%a"]]
+[%assign c-art=site.art|where:"date",c-datestrip%]
+[[c-art]]
 
 
-{%endfor%}</div>
+[%endfor%]</div>
 
 /!--code breakdown (yw):
 	- for c in site.data.characters
