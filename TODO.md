@@ -19,4 +19,4 @@
 - update 404.html/sitemap, also after The Great Reorganizing
 - finally, delete the redirects? don't thiiink I link to the art-category indexes on other sites
 
-sled graphics.... <https://www.flickr.com/photos/10574543@N08/2761106350/in/photostream/> for banner, maybe a DIY texture with 
+sled graphics.... <https://www.flickr.com/photos/10574543@N08/2761106350/in/photostream/> for banner, maybe a DIY texture with my own brushes for the bg

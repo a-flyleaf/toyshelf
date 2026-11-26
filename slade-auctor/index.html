@@ -12,7 +12,7 @@ sec:
       
       Of all the short-lived, one-off characters I've spawned for RPs, Slade has managed to be the most memorable. *Why,* I'm not sure. My stint in ’Souls was short, and while I was frankly a little too young for the forum they welcomed me with open arms anyway. In retrospect, it's probably most notable for being my *first* dive into a dedicated RP forum. I wasn't too confident in my character creation at the time, so I took the suggestion of a newbie guide <small>(which I cannot find again for the life of me...)</small> and modeled Slade loosely after myself.
       
-      Thus he is a writer. His surname translates, simply, to "[author](https://en.wiktionary.org/wiki/auctor)." Does he have opposable thumbs with which to write? ...No. On paper <small>(pun not intended)</small> he could've been turned into a thumb-having not!werewolf, with time and character development; in practice he never got there. Nowadays he sports a thick coat of amber, encased 5ever in my files and now this Toyshelf site.
+      Thus he is a writer. His surname is, simply, "[author](https://en.wiktionary.org/wiki/auctor)." Does he have opposable thumbs with which to write? ...No. On paper <small>(pun not intended)</small> he could've been turned into a thumb-having not!werewolf, with time and character development; in practice he never got there. Nowadays he sports a thick coat of amber, encased 5ever in my files and now this Toyshelf site.
   - id: "trivia"
     txt: |-
       - Part of the character creation guide suggested finding a voiceclaim. I vaguely remember spending a very long time trawling a site where voice actors uploaded portfolio reels, primarily consisting of voiceovers for commercials and the stray audiobook. Small- or no-name stuff. It, like the guide itself, has been lost to the sands of time and memory.  
@@ -22,11 +22,11 @@ sec:
       - Art and photos of coyotes where coyotes shouldn't be tend to make me think of him. [This painting](https://artbycreeps.tumblr.com/post/769862237053714432/somber-22x28-inches-oil-on-wood-sold), for instance, and [this roof dog](https://bestthingfortoday.tumblr.com/post/115113583299/wild-coyote-on-the-roof-of-a-bar-queens-ny). ...Hm, now that I write that, maybe I should use the concept for my own art....
   - id: "gallery"
     txt: |-
-      ### From the Archives
-      I've saved as many crusty forum graphics as I could salvage, because I am a fiend for saving digital ephemera.
-      
-      ### By Yours Truly
-      [toyshelf gallery; 2026+]
+      ### 2011--2025
+      Scrounged up from around my files & (re)published directly on Toyshelf.
+    txt2: |-
+      ### 2026+
+      Posted elsewhere on my site first. These links open in new tabs!
 ---
 <!doctype html>
 <html><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -66,22 +66,36 @@ sec:
 		figcaption{font-style:italic;}
 		#background p:first-of-type::first-line{font-variant:small-caps; letter-spacing:0.05em;}
 		#trivia li{margin:.5em 0;}
+		
+		#gallery>div{text-align:center;}
+		h3{font-family:verdana,sans-serif; font-size:2em; color:#606060; padding:.25em 0 0;}
+		#gallery p{margin:0 0 .5em;}
+		.gallery{line-height:0;}
+		.gallery a{display:inline-block; border:1px solid #000;}
+		.gallery img{border:1px solid #fff;}
+		.gallery a:hover,.gallery a:active,.gallery a:focus{filter:none; opacity:.75;}
+		#g25 a{margin:5px;}
+		#g26 a{margin:2.5px;}
     
     footer{font-style:italic; font-size:.825em;}
-    footer ul{list-style-type:none; margin:.5em 0;}
+    footer ul{list-style-type:none; margin:.5em auto; max-width:13.75em;}
 		footer li{margin:.25em 0;}
 		footer ul+ul{margin-top:1em;}
   </style>
 </head><body><div id="wrap">
   <div id="box">
-    <header><img src="https://placehold.co/900x200/606060/808080.jpg" alt=""><h1 class="x">Slade Auctor</h1></header>
+    <header><img src="https://placehold.co/900x300/606060/808080.jpg" alt=""><h1 class="x">Slade Auctor</h1></header>
     <nav><ul>{%for s in page.sec%}{%unless forloop.first%}
       <li{%if forloop.last%} id="last"{%endif%}><a href="#{{s.id}}">{{s.id}}</a></li>
     {%endunless%}{%endfor%}</ul></nav>
     <main>{%capture inc-url%}{%include url.html%}{%endcapture%}
       {%for s in page.sec%}<section id="{{s.id}}">{%unless forloop.first%}
 				<h2><div class="m-wrap">{{s.id|capitalize}}</div></h2>{%endunless%}
-        <div class="m-wrap">{{s.txt|markdownify|replace:"INC_URL",inc-url}}</div>
+        <div class="m-wrap">{{s.txt|markdownify|replace:"INC_URL",inc-url}}</div>{%if s.id=="gallery"%}
+				<div class="gallery" id="g25">{%for a in site.art%}{%if a.tags contains "slade"%}<a href="{%include url.html%}{{a.url}}"><img src="{%include url.html%}/assets/img/art/{{a.date|date:'%F'}}-tn{%if a.tags.size>1%}-slade{%endif%}.jpg" alt="{{a.title}}"></a>{%endif%}{%endfor%}</div>
+				<hr>
+				<div class="m-wrap">{{s.txt2|markdownify}}</div>
+				<div class="gallery" id="g26"><!--copied from the art index-->{%for a in site.data.art-newer%}{%if a.tags contains "slade"%}{%capture year%}{{a.date|date:"%Y"}}{%endcapture%}<a href="https://a-flyleaf.github.io/art-{{year}}/{{a.slug}}" target="_blank"><img src="https://a-flyleaf.github.io/art-{{year}}/assets/art/{{a.slug}}_100.png" alt="{{a.title}}"></a>{%endif%}{%endfor%}</div>{%endif%}
       </section>{%endfor%}
     </main>
   </div>
@@ -89,7 +103,7 @@ sec:
   <footer>
 		<ul>
       <li>graphics by respective owners</li>
-      <li>banner photo by <a href="https://www.flickr.com/photos/10574543@N08/">Ber'Zophus on Flickr</a></li>
+      <li>banner photo: "<a href="https://www.flickr.com/photos/10574543@N08/2761106350/">Watchful Coyote</a>" by <a href="https://www.flickr.com/photos/10574543@N08/">Ber'Zophus</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
     </ul>
     <ul><li>a page from <a href="{%include url.html%}">a-flyleaf’s toyshelf</a></li>
     </ul></footer>
