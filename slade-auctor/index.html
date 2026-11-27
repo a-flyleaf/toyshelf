@@ -47,7 +47,7 @@ sec:
     
     header{line-height:0;}
     
-    nav{background:#172F42 /*254052 overlay 50%*/; color:#C6BDAD; padding:.25em 1em; text-transform:uppercase; font-family:verdana,sans-serif; font-size:.825em; letter-spacing:.125em; border-top:1px solid #000; border-bottom:1px solid #000;}
+    nav{background:#172F42 /*#254052 overlay 50%*/; color:#C6BDAD; padding:.25em 1em; text-transform:uppercase; font-family:verdana,sans-serif; font-size:.825em; letter-spacing:.125em; border-top:1px solid #000; border-bottom:1px solid #000;}
     nav ul{list-style-type:none;}
     nav li{display:inline-block;} nav li:after{content:" ·";}/*include the space for more*/ #last:after{content:none;}
     nav a{text-decoration:none; display:inline-block; padding:0 .25em;}
@@ -85,6 +85,15 @@ sec:
 		footer a{text-decoration-color:rgba(255,255,255,.5);}
 		#home{font-weight:bold; text-decoration:none;}
 		#home:hover,#home:active,#home:focus{color:#fff;}
+		
+		@media (prefers-color-scheme:dark){
+			a:focus{outline-color:#F2EFEB;}
+			::selection{background:#254052;}
+			nav{background:#254052;}
+			main{background:#202020; color:#C1BDB5 /*#C6BDAD but 50% desaturated*/; border-color:#101010;}
+			h2 .m-wrap{color:inherit;}
+			h3{color:#9f9f9f;}
+		}
   </style>
 </head><body><div id="wrap">
   <div id="box">
