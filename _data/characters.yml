@@ -19,22 +19,22 @@
   group: misc
   year: 2010
   yr-note: "'SoulsRPG forum join date in December"
-  page: 1
+  page: "slade-auctor"
 
 - name: nico
   group: cmyk
   year: 2012
-  page: 1
+  page: "disaster-crew/nico"
 - name: ivy
   group: cmyk
   year: 2012
-  page: 1
+  page: "disaster-crew/ivy"
 
 - name: zero
   group: misc
   year: 2012
   yr-note: "dA ref posted in August; N&I spawned from the CoroCoro leak in April"
-  page: 1
+  page: "misc/zero"
   artfight: 1
 
 - name: roommates
@@ -47,12 +47,12 @@
   group: misc
   year: 2016
   artfight: 1
-  page: 1
+  page: "misc/sawface"
 
 - name: ehr
   group: misc
   year: 2017
-  page: 1
+  page: "misc/eel-horse-raptor"
 
 - name: species
   group: misc
@@ -63,23 +63,23 @@
 - name: ava
   group: cmyk
   year: 2018
-  page: 1
+  page: "disaster-crew/ava"
 - name: tara
   group: cmyk
   year: 2018
-  page: 1
+  page: "disaster-crew/tara"
 - name: vexus
   group: cmyk
   year: 2018
-  page: 1
+  page: "disaster-crew/vexus"
 - name: levi
   group: cmyk
   year: 2018
-  page: 1
+  page: "disaster-crew/levi"
 - name: dodder
   group: cmyk
   year: 2018
-  page: 1
+  page: "disaster-crew/dodder"
 
 - name: sika
   group: misc

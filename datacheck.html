@@ -76,10 +76,9 @@ layout: none
 					<td>{{c.group}}</td>
 					<td>{{c.year}}</td>
 					<td class="{%if c.yr-note%}txt{%else%}empty{%endif%}">{{c.yr-note|markdownify}}</td>
-					<td{%if c.page==0%} class="empty"{%endif%}>{%if c.page==1%}1{%else%}0{%endif%}</td>
+					<td{%if c.page==0%} class="empty"{%endif%}>{%if c.page==0%}0{%else%}/<a href="{%include url.html%}/{{c.page}}">{{c.page}}</a>{%endif%}</td>
 				</tr>{%endfor%}</tbody>
 			</table>
-			<p>*to be linked when I figure out how I actually want to handle these</p>
 		</div><!--/.dt-->
 	</details>
 	
