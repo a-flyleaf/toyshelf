@@ -1,6 +1,8 @@
 ---
 layout: 1
 title: changelog
+
+css: "sup{font-size:.625em; line-height:0;}"
 ---
 log of changes, not including art additions
 
@@ -20,7 +22,6 @@ log of changes, not including art additions
 - July 22, 24: more fixes
 - August 1: [/newhell]({%include url.html%}/newhell) (for lack of a better title)
 - August 2: reconfigure art tagging
-	- redundant with the disaster crew profile galleries
 - August 6: better [ArtFight](https://a-flyleaf.github.io/artfight/etc/roster) links<!--deliberately leaving this as etc/roster since it's not character-specific-->
 - August 25: no multi no problem (backend thing)<!--had a "multi: y" for any art with multiple characters (multiple thumbnails), but swapped out "if.multi" for "if.art.tags.size>1"-->
 - September 9: individual page for ["sawface"]({%include url.html%}/misc/sawface)
@@ -28,18 +29,16 @@ log of changes, not including art additions
 - December 24: fixes + copyediting, disaster crew voiceclaim links
 
 ## 2023
-\* = page made but intentionally not linked anywhere (yet?)
-
-- January 11: disaster crew "links" draft\*
+- January 11: disaster crew "links" draft
 - July 4: assorted copyedits, disaster crew "origins" page
 - August 1: teeny lil fixes
 
-<br>
-Barely touched this site in 2024, besides other miniscule fixes that weren't published until later.
+## 2024?
+Barely touched this site. Various miniscule fixes throughout the year.
+
+Henceforth not noting copyedits & fixes unless substantial.
 
 ## 2025
-henceforth not noting copyedits & fixes unless substantial
-
 - January 6: linked [aforementioned "origins" writeup]({%include url.html%}/disaster-crew/origins) on disaster crew index
 - February 17:
 	- re-linked font from main repo
@@ -53,7 +52,8 @@ henceforth not noting copyedits & fixes unless substantial
 	- finished & linked a [neon Zero profile from 2025]({%include url.html%}/misc/zero-profile)
 - June 24: added [brame animal.]({%include url.html%}/misc#brame)
 - June 29: individual page for [Slade&nbsp;Auctor]({%include url.html%}/misc/slade-auctor)
-- July 14: [WIP old-style Slade profile]({%include url.html%}/misc/slade-profile)
+- July 14: WIP old-style Slade profile
+	- later moved to [a shriblet](https://a-flyleaf.github.io/shriblets/2026-07-1314-sladepage)
 - August 2: [disaster crew shitdoodle saga]({%include url.html%}/disaster-crew/2018-06-15)
 - August 24:
 	- character data is a thing now
@@ -69,8 +69,7 @@ henceforth not noting copyedits & fixes unless substantial
 	- revamped cmyk page's last section to a linkhub
 	- directory shuffling:
 		- art/disaster-crew → disaster-crew/art
-		- art/newhell nuked entirely, redirects to index gallery subheading
+		- art/newhell nuked entirely, redirects to index#gallery
 		- art/misc deliberately not touched for now
-	- combined Slade's pages into one decorative-layout page (still working on it)
-- November 26:
-	- Slade page: gallery, actual banner
+	- combined Slade's page+profile into one old-style catch-all
+- November 26: finished [new Slade page]({%include url.html%}/slade-auctor)
