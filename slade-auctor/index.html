@@ -34,43 +34,43 @@ sec:
   <style>
     *{box-sizing:border-box; font-size:100%; margin:0; padding:0; font-size:100%;}
     header,main,nav,section,footer{display:block;}
-    body{background:#808080; font-family:cambria,georgia,sans-serif; color:#000; padding:1em; background-image:url(https://placehold.co/200x200/808080/606060.jpg); background-attachment:fixed; background-position:center;} /*subtle repeating texture? grungy.*/
+    body{background:#254052; font-family:cambria,georgia,sans-serif; padding:1em; background-image:url(slade-bg.jpg); background-attachment:fixed; background-position:center; background-size:cover;}
 		.x{position:absolute; left:-999px; width:1px; height:1px; top:auto; overflow:hidden;}
 		
     #wrap{max-width:900px; text-align:center; margin:0 auto;}
     img{max-width:100%; height:auto;}
-    a{color:inherit; text-decoration-style:dashed; text-underline-offset:.125em;} a:hover,a:active,a:focus{color:#fff; text-decoration:none; text-shadow:0 0 .25em #000;} a:focus{outline:solid #000;}
-		::selection{background:#404040; color:#efefef; background:rgba(0,0,0,.5); text-shadow:0 0 .25em #000,0 0 .5em #000;} img::selection{background:0;}
+    a{color:inherit; text-decoration-style:dashed; text-underline-offset:.125em;} a:hover,a:active,a:focus{color:#F2EFEB; text-decoration:none; text-shadow:0 0 .25em #000;} a:focus{outline:solid #000; outline-color:rgba(0,0,0,.75);}
+		::selection{background:#254052; color:#F2EFEB; background:rgba(37,64,82,.75); text-shadow:0 0 .25em #000,0 0 .5em #000;} img::selection{background:0;}
 		small{font-size:.85em;}
     
-    #box{border:1px solid #000; box-shadow:0 0 1em rgba(0,0,0,.5),0 0 .5em; margin:1em;}
+    #box{border:1px solid #000; box-shadow:0 0 1em rgba(0,0,0,.5); margin:1em;}
     
     header{line-height:0;}
     
-    nav{background:#404040; color:#bfbfbf; padding:.25em 1em; text-transform:uppercase; font-family:verdana,sans-serif; font-size:.825em; letter-spacing:.05em; border-bottom:2px solid #808080;}
+    nav{background:#172F42 /*254052 overlay 50%*/; color:#C6BDAD; padding:.25em 1em; text-transform:uppercase; font-family:verdana,sans-serif; font-size:.825em; letter-spacing:.125em; border-top:1px solid #000; border-bottom:1px solid #000;}
     nav ul{list-style-type:none;}
     nav li{display:inline-block;} nav li:after{content:" ·";}/*include the space for more*/ #last:after{content:none;}
     nav a{text-decoration:none; display:inline-block; padding:0 .25em;}
     
-    main{background:#bfbfbf; padding:1em; text-align:left;}
+    main{background:#C6BDAD /*#bfbfbf+#CFBC9C 50%*/; padding:1em; text-align:left; border-top:2px solid #806D54; border-color:rgba(128,109,84,.5);}
 		.m-wrap{max-width:42.5rem; margin:0 auto;}
     section{overflow:auto;}
-		h2{border-bottom:2px dashed #808080; margin:2em 0 .5em;}
+		h2{border-bottom:2px dashed #6F665A; margin:2em 0 .5em;}
 		h2 .m-wrap{font-size:1.5em; color:#202020;}
     p,main ul{line-height:1.35; font-size:1.15em;} p+p{margin-top:1em;}
 		main ul{margin-left:1em;}
-		/*not used atm*/ hr{background:0; border:0; border-bottom:2px solid; margin:2em auto 1em; max-width:35%;}
+		hr{background:0; border:0; border-bottom:2px solid; margin:2em auto 1em; max-width:35%;}
     
 		#float{text-align:center; padding-bottom:1em;} #float img{pointer-events:none;}
     @media only screen and (min-width:500px){
-			#float{float:right; padding:0;}
+			#float{float:right;}
 			#float img{transform:scaleX(-1);}}
 		figcaption{font-style:italic;}
 		#background p:first-of-type::first-line{font-variant:small-caps; letter-spacing:0.05em;}
 		#trivia li{margin:.5em 0;}
 		
 		#gallery>div{text-align:center;}
-		h3{font-family:verdana,sans-serif; font-size:2em; color:#606060; padding:.25em 0 0;}
+		h3{font-family:verdana,sans-serif; font-size:2em; color:#6F665A /*#806D54+#606060 50%*/; padding:.25em 0 0; letter-spacing:-.025em;}
 		#gallery p{margin:0 0 .5em;}
 		.gallery{line-height:0;}
 		.gallery a{display:inline-block; border:1px solid #000;}
@@ -79,10 +79,12 @@ sec:
 		#g25 a{margin:5px;}
 		#g26 a{margin:2.5px;}
     
-    footer{font-style:italic; font-size:.825em;}
+    footer{font-style:italic; font-size:.825em; color:rgba(255,255,255,.625);}
     footer ul{list-style-type:none; margin:.5em auto; max-width:13.75em;}
 		footer li{margin:.25em 0;}
-		footer ul+ul{margin-top:1em;}
+		footer a{text-decoration-color:rgba(255,255,255,.5);}
+		#home{font-weight:bold; text-decoration:none;}
+		#home:hover,#home:active,#home:focus{color:#fff;}
   </style>
 </head><body><div id="wrap">
   <div id="box">
@@ -105,7 +107,8 @@ sec:
   <footer>
 		<ul>
       <li>banner photo: "<a href="https://www.flickr.com/photos/10574543@N08/2761106350/">Watchful Coyote</a>" by <a href="https://www.flickr.com/photos/10574543@N08/">Ber'Zophus</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+			<li><a href="https://pixabay.com/photos/wall-dark-wooden-green-grunge-1846965/">background texture</a> by <a href="https://pixabay.com/users/pexels-2286921/">Pexels</a></li>
     </ul>
-    <ul><li>a page from <a href="{%include url.html%}">a-flyleaf’s toyshelf</a></li>
-    </ul></footer>
+    a page from <a href="{%include url.html%}" id="home">a-flyleaf’s toyshelf</a>
+	</footer>
 </div><!--/wrap--></body></html>
