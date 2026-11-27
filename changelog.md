@@ -72,4 +72,6 @@ Henceforth not noting copyedits & fixes unless substantial.
 		- art/newhell nuked entirely, redirects to index#gallery
 		- art/misc deliberately not touched for now
 	- combined Slade's page+profile into one old-style catch-all
-- November 26: finished [new Slade page]({%include url.html%}/slade-auctor)
+- November 26:
+	- finished [new Slade page]({%include url.html%}/slade-auctor)
+	- reconstructed the misc index backend

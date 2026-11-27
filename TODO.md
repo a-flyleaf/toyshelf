@@ -10,13 +10,18 @@
 
 [8/24] hey didn't I want to put the sika concept doc here... also put a full image on the misc page instead of that one lonely thumbnail, like the cringetober duo
 
-[10/18] ok so we now have like. dated base-layout pages & fancily-formatted pages for Multiple characters now; Zero, Slade, sawface with the commission someday maybe, The Entire Disaster Crew. can we like. merge these, or more clearly deprecate the base layout ones
-+/cmyk was originally meant to have images (WHO > character thumbnails under the sentence; DOSSIER > left-floating images near the stats) but NGL I kinda like it without. pictures can stay on the more OC-esque pages.
+[10/18] /cmyk was originally meant to have images (WHO > character thumbnails under the sentence; DOSSIER > left-floating images near the stats) but NGL I kinda like it without. pictures can stay on the more OC-esque pages.
 
+[interim, TL;DR'd:]
+toyshelf "canonical" pages
+	- zero (exists, redo)
+	- sawface
+	- ehr
+	- brame (newer but warranted, keeps it more centralized than artfight/artdumps/old concepts/shriblet....)
 
 [11/20]
 - inconsistent alt text use throughout the site... *eh* smg to save for a layout overhaul
 - update 404.html/sitemap, also after The Great Reorganizing
 - finally, delete the redirects? don't thiiink I link to the art-category indexes on other sites
 
-sled graphics.... <https://www.flickr.com/photos/10574543@N08/2761106350/in/photostream/> for banner, maybe a DIY texture with my own brushes for the bg
+[11/26] punt the roommates bit to a disaster-crew other character page? can include the pets, *maybe* parents

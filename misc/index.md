@@ -32,44 +32,43 @@ ch:
   - id: "slade"
     nm: "Slade Auctor"
     url: "slade-auctor"
+    img-tmp: 1
     whose: "his"
   
   - id: "zero"
     url: "misc/zero"
+    img-tmp: 1
     whose: "his"
   
   - id: "roommates"
     nm: "Flynn Smith & Ren Brandt"
     fig: "https://angelicguy.tumblr.com/post/174622796714/wakes-up-oh-fuck-i-need-to-protect-women-runs"
     desc: |-
-      Scrapped characters from [<i>The Firebird Effect</i>](https://a-flyleaf.github.io/projects/tfe) that got developed a whole lot more than their merged version. (They could probably have their own pages but, for lack of a better category, they're getting shoehorned here for now.) Both candidates for minor characters in the [disaster duo]({%include url.html%}/disaster-crew)'s storyline, Flynn primarily and Ren by extension.
+      Scrapped characters from [<i>The Firebird Effect</i>](https://a-flyleaf.github.io/projects/tfe). In later drafts they got merged into one guy, but they're developed more thoroughly as separate people. Both are candidates for minor characters in the [disaster duo](INCURL/disaster-crew)'s storyline, Flynn primarily and Ren by extension.
       
-      Flynn's whole-ass story, plus a mini gallery, is in [this shriblet](https://a-flyleaf.github.io/shriblets/2019-05-wiki); Ren has no equivalent.
-      
-      - uhhh I don't feel like reposting all the wiki stuff unless they're gonna get their own pages
-      - although unless I wanna overhaul the tag system they *should* just have a disaster-crew page for ease of linking
-      
-      Notes to self aside, [here's the Flynn art]({%include url.html%}/art/flynnard) that made it here.
+      Flynn's whole-ass story, plus a mini gallery, is in [this shriblet](https://a-flyleaf.github.io/shriblets/2019-05-wiki); Ren has no equivalent. Flynn also appears in [this doodle](INCURL/art/flynnard).
   
   - id: "sawface"
     nm: "“sawface”"
     url: "misc/sawface"
+    img-tmp: 1
     whose: its
   
   - id: "ehr"
     nm: "eel-horse-raptor"
     url: "misc/eel-horse-raptor"
+    img-tmp: 1
     whose: its
   
   - id: "species"
     nm: "scrapped species"
     desc: |-
-      Around early 2018, a couple friends invited me to build a RP with custom worlds and species. This is the thing I made up. I don't remember anything else about it, nor have I drawn it much since, but I figured I'd shelve it here anyway.
+      Around early 2018, I was invited to an RP where each player made up their own world and species. The RP never took off and I don't remember much about it, but I figured I'd shelve my hypothetical contribution here anyway.
   
   - id: "sika"
     nm: "“sika”"
     desc: |-
-      At one point in 2018 I read [Junji Ito's <i>Fragments of Horror</i>](https://en.wikipedia.org/wiki/Fragments_of_Horror) and was inspired by [one story](https://junjiitomanga.fandom.com/wiki/Lingering_Farewell)'s idea of the "after-image," in which a deceased person lingers long after death---in a way that feels very real to both the people around them and the deceased themself. 
+      At one point in 2018 I read [Junji Ito's <i>Fragments of Horror</i>](https://en.wikipedia.org/wiki/Fragments_of_Horror) and was inspired by [the idea of an "after-image,"](https://junjiitomanga.fandom.com/wiki/Lingering_Farewell) in which a deceased person lingers long after death---in a way that feels very real to both the people around them and the deceased themself. 
       
       In retrospect I don't think I changed enough from the base concept to really consider it my own, but if other one-off designs can be here, so can this one <span style="display:inline-block; padding-right:.25em;">¯\\\_( :V )_/¯</span> Major difference was that, instead of fading away, the person turned into a deer-cryptid, slowly transforming over the course of the story until running off at the end.
     desc2: |-
@@ -117,8 +116,8 @@ ch:
     desc: |-
       A horrible, horrible amalgamate creature which spawned in mid-2023, proceeded to collect dust for a few years, and got revisited with a fullbody design in 2026. [Inspiration moodboard is a shriblet.](https://a-flyleaf.github.io/shriblets/2026-09-27-brame)
     desc2: |-
-      It is mostly here to archive of pre-2026 art. As of 2026 I've started using [a new gallery site](https://a-flyleaf.github.io/art-2026/), where you can find it in [three terribe dimensions](https://a-flyleaf.github.io/art-2026/brame).
-  
+      It is mostly here to archive of pre-2026 art. As of 2026 I've started using [a new gallery site](https://a-flyleaf.github.io/art-2026/), where you can find it in [three terribe dimensions](https://a-flyleaf.github.io/art-2026/brame) and also [a bus](https://a-flyleaf.github.io/art-2026/bramebus).
+
 ---
 Assorted designs that I've remembered through the years. Most aren't Developed Characters with set personalities and backstories and all that jazz, they kinda just Exist and spark joy so here they are~
 
@@ -133,14 +132,15 @@ Ordered chronologically by creation, more or less. Those with over 9 [artstuffs]
 	{%endfor%}</ul>
 </nav>
 
-<div id="misc-all"><!--what the fuck is the defaul #all... where am I using it....-->{%for c in page.ch%}
+{%capture inc-url%}{%include url.html%}{%endcapture%}
+<div id="misc-all"><!--what the fuck is the defaul #all... where am I using it....-->{%for c in page.ch%}<section id="{{c.id}}">
 	<h2 id="{{c.id}}">{%if c.nm%}{{c.nm}}{%else%}{{c.id|capitalize}}{%endif%}</h2>
 	{%if c.url%}
-		<figure><a href="{%include url.html%}/{{c.url}}"><img src="{%include url.html%}/assets/img/{{c.id}}.png" alt=""/></a></figure>
+		<figure><a href="{%include url.html%}/{{c.url}}"><img src="{%include url.html%}/assets/img/{{c.id}}{%if c.img-tmp%}-tmp{%endif%}.png" alt=""/></a></figure>
      <p class="movin"><a href="{%include url.html%}/{{c.url}}" class="box moved">Has {{c.whose}} own page!</a></p>
 	{%else%}
 		{%if c.fig%}<figure><a href="{{c.fig}}"><img src="{%include url.html%}/assets/img/{{c.id}}.png" alt=""/></a></figure>{%endif%}
-		{{c.desc|markdownify}}
+		{{c.desc|markdownify|replace:"INCURL",inc-url}}
 		{%unless c.fig%}<div id="gallery">{%for art in site.art%}{%if art.tags contains c.id%}<a href="{%include url.html%}{{art.url}}"><img src="{%include url.html%}/assets/img/art/{{art.date|date:"%F"}}-tn{%if art.tags.size>1%}-{{c.id}}{%endif%}.jpg" alt="{{art.title}}"/></a>{%endif%}{%endfor%}</div>{%endunless%}{{c.desc2|markdownify}}
 	{%endif%}
-{%endfor%}</div>
+</section>{%endfor%}</div>
